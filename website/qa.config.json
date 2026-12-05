@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-111-bench"],
+  "steps": [
+    {"name": "saved reading shows seed 1000", "actions": [], "expect": [{"text": ["#reading-seed", "^1000$"]}, {"count": ["#reading-list dd", 3]}]},
+    {"name": "choose JOB seed 1007 at 1.0x", "actions": [{"select": ["#workload", "job"]}, {"select": ["#seed", "1007"]}, {"click": "[data-budget='1']"}], "expect": [{"text": ["#compare", "JOB seed 1007, budget 1\\.0×"]}, {"count": ["#arms .arm", 2]}, {"count": ["#chart path.series", 2]}]},
+    {"name": "back to CEB seed 1003 at 0.25x", "actions": [{"select": ["#workload", "ceb"]}, {"select": ["#seed", "1003"]}, {"click": "[data-budget='0.25']"}], "expect": [{"text": ["#compare", "CEB seed 1003, budget 0\\.25×"]}, {"text": ["#arms .arm.ratio", "ceb-ratio-seed1003\\.json"]}]},
+    {"name": "open the limits", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) ul"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"select": ["#workload", "ceb"]}, {"select": ["#seed", "1012"]}, {"click": "[data-budget='0.5']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "title": "Low Rank Learning for Offline Query Optimization",
+    "version": "arXiv 2504.06399v1",
+    "url": "https://arxiv.org/abs/2504.06399",
+    "pdf_sha256": "278080b727ecfdf4744373ca1f9c8fab55c4096c5c8a30602985998025eee7d5"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 System Model",
+    "4.1 Problem Definition",
+    "4.2 Active Learning on a Low-Rank Matrix",
+    "4.3.1 Linear method (ALS, censored technique)",
+    "5 Experiments: setup, workloads, Table 1, techniques",
+    "5.1 Performance Improvements",
+    "5.2 Overhead",
+    "6 Conclusions and Future Work"
+  ],
+  "pages_total": 15,
+  "pages_read": 11,
+  "pages_skimmed": 4,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13],
+  "pages_skimmed_list": [11, 12, 14, 15],
+  "figures_total": 18,
+  "figures_inspected": [
+    "Figure 1 (text)",
+    "Figure 5 (page 9 rendered as image)",
+    "Figure 6 (page 9 rendered as image)",
+    "Figure 7 (page 9 rendered as image)",
+    "Figure 8 (page 9 rendered as image)",
+    "Table 1 (text)",
+    "Algorithm 1 (text)",
+    "Algorithm 2 (text)"
+  ],
+  "code": {
+    "repo": "https://github.com/zixy17/LimeQO",
+    "commit": "d560b2fe7448f246d4cc7a7f8c5b20bebafc06b0",
+    "license": "MIT",
+    "files_read": [
+      {"path": "README.md", "lines": 140},
+      {"path": "setup.py", "lines": 20},
+      {"path": "limeqo.ipynb (code cells 0 to 8)", "lines": 184},
+      {"path": "src/run_experiment.py", "lines": 70},
+      {"path": "src/models/matrix_factorization.py", "lines": 71},
+      {"path": "src/strategies/limeqo.py", "lines": 122},
+      {"path": "src/strategies/greedy.py", "lines": 81},
+      {"path": "src/strategies/random.py", "lines": 66},
+      {"path": "src/data/dataset.py (lines 1 to 120 of 257)", "lines": 120}
+    ]
+  },
+  "excluded": [
+    {"path": "src/strategies/limeqo_plus.py, src/models/tcnn.py", "reason": "LimeQO+ needs the EXPLAIN plan bundle and neural training; not the reproduced result"},
+    {"path": "src/strategies/qo_advisor.py, src/strategies/oracle.py", "reason": "QO-Advisor needs optimizer costs from the plan bundle; oracle is the row minimum"},
+    {"path": "draw/*.ipynb, experiment/*", "reason": "figure notebooks and saved author outputs; not read in this stage"},
+    {"path": "pages 11, 12, 14, 15", "reason": "new queries, data shift, rank and LimeQO+ ablations, references; skimmed, nothing claimed from them"}
+  ],
+  "open_questions": [
+    "Section 5.1 says 'For the CEB workload, after one default workload time, LimeQO and LimeQO+ reduce latency to 3.25 hours'; the 3.25 h and 2.74 h optimum match DSB in Table 1, so this sentence likely means DSB.",
+    "Table 1 lists DSB with 1040 queries; the released dsb-matrix.csv has 964 rows (default 17090.7 s = 4.75 h, optimal 9870.8 s = 2.74 h, both matching Table 1).",
+    "The notebook stops at 6 h of exploration and uses np.random.seed(42); the paper reports mean and standard deviation over five repetitions while run_experiment.py repeats LimeQO 20 times. Which repetition count produced Figure 5 is not stated in the code.",
+    "Exploration time in the notebook subtracts the default workload time; src/strategies/limeqo.py does not. Which convention Figure 5 uses needs checking against experiment/ceb/."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "study-111",
+ "institution": "University of Pennsylvania",
+ "area": "database systems: offline learned query optimization",
+ "accent": "#6f5c0f",
+ "type_pairing": "Iowan Old Style headings / Avenir Next text and labels / ui-monospace figures",
+ "archetype": "stopwatch log split: question, finding and control left, one saved seed reading right, seed bench below",
+ "signature": "budget ticks: the 0.25x, 0.5x and 1.0x exploration budgets drawn as stopwatch ticks under the curve and reused as the compare controls"
+}

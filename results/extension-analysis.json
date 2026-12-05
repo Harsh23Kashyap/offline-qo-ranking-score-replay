@@ -1,0 +1,98 @@
+{
+ "ceb": {
+  "at_0.25": {
+   "diff_s": 134.25062177731434,
+   "lo_s": 46.34666490004501,
+   "hi_s": 222.15457865458364,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "inconclusive",
+   "mean_ratio_s": 5809.966172493421,
+   "mean_absolute_s": 5944.216794270736
+  },
+  "at_0.5": {
+   "diff_s": 256.7577400390919,
+   "lo_s": 212.206836704185,
+   "hi_s": 301.30864337399885,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "ratio better",
+   "mean_ratio_s": 5181.262749222608,
+   "mean_absolute_s": 5438.0204892617
+  },
+  "at_1.0": {
+   "diff_s": 181.10473786867533,
+   "lo_s": 147.97619403803165,
+   "hi_s": 214.233281699319,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "ratio better",
+   "mean_ratio_s": 4672.4542998258885,
+   "mean_absolute_s": 4853.559037694564
+  },
+  "mechanism": {
+   "ratio": {
+    "mean_picked_row_latency_s": 35.22394425533217,
+    "model_timeout_rate": 0.7055456391949283,
+    "nonfinite_step_fraction": 0.0,
+    "nonfinite_flag": false,
+    "runs": 26
+   },
+   "absolute": {
+    "mean_picked_row_latency_s": 49.826329823783325,
+    "model_timeout_rate": 0.6096687555953447,
+    "nonfinite_step_fraction": 0.0,
+    "nonfinite_flag": false,
+    "runs": 26
+   }
+  }
+ },
+ "job": {
+  "at_0.25": {
+   "diff_s": 0.0,
+   "lo_s": 0.0,
+   "hi_s": 0.0,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "tie",
+   "mean_ratio_s": 180.57228660583496,
+   "mean_absolute_s": 180.57228660583496
+  },
+  "at_0.5": {
+   "diff_s": 4.644022895739624,
+   "lo_s": -18.31272901706441,
+   "hi_s": 27.600774808543658,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "tie",
+   "mean_ratio_s": 146.01893508434296,
+   "mean_absolute_s": 150.66295798008258
+  },
+  "at_1.0": {
+   "diff_s": 2.26203735975119,
+   "lo_s": -10.013368622401499,
+   "hi_s": 14.537443341903879,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "tie",
+   "mean_ratio_s": 102.53072122427133,
+   "mean_absolute_s": 104.79275858402252
+  },
+  "mechanism": {
+   "ratio": {
+    "mean_picked_row_latency_s": 6.126792524366708,
+    "model_timeout_rate": 0.7443820224719101,
+    "nonfinite_step_fraction": 0.0,
+    "nonfinite_flag": false,
+    "runs": 26
+   },
+   "absolute": {
+    "mean_picked_row_latency_s": 6.557115174956265,
+    "model_timeout_rate": 0.736426456071076,
+    "nonfinite_step_fraction": 0.0,
+    "nonfinite_flag": false,
+    "runs": 26
+   }
+  }
+ }
+}

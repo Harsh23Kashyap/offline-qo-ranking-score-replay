@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/limeqo-case-ceb-seed1012-0.5x.json"
+exit 0
+export check PASS
+

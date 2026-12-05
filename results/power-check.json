@@ -1,0 +1,17 @@
+{
+ "source": "results/baseline/summary.json released runs at 0.5x default budget, CEB",
+ "paper_ordering_check": {
+  "gap_greedy_minus_limeqo_s": 722.7,
+  "sd_limeqo_s": 123.4,
+  "sd_greedy_s": 343.2,
+  "n_per_arm": 5,
+  "se_diff_s": 163.1,
+  "z": 4.43
+ },
+ "extension_cohort": {
+  "precision_floor_ci_halfwidth_s": 108.0,
+  "sd_ratio_s": 123.4,
+  "sd_absolute_assumed_s": 246.8,
+  "n_per_arm_required": 26
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/ceb-absolute-seed1000.json": "45d306b3cb376fa098112c60a0001af286dfc8fbad5afdcd049936a53172d51b",
+  "results/extension/ceb-absolute-seed1001.json": "738979ab4cfd7bc584865de1e87559fbe78e3c41e4082fe5529d25c0ea341700",
+  "results/extension/ceb-absolute-seed1002.json": "afa4754ac012eb732c93fbd3cbbb1446e8e272faa40f3326154f8f0a772ea625",
+  "results/extension/ceb-absolute-seed1003.json": "2d9bd6111273706913d0d9595663e486e944b6d5772e8e1095b4a3c42f633a8d",
+  "results/extension/ceb-absolute-seed1004.json": "d1e309a982e992487d46356d7eeeda63503e26e9257a961ba4e89c7e35f5119a",
+  "results/extension/ceb-absolute-seed1005.json": "87eabd2e63ec57ab89b88ac9e7900e9a4278e017f52abd939dc981044bf42149",
+  "results/extension/ceb-absolute-seed1006.json": "584d06929aa1d318a0eabc7da8ec480dfbb41ba7cfbfbb0655c57cebab8dcff5",
+  "results/extension/ceb-absolute-seed1007.json": "1ca1daf752eeac1dfe9df55cba654d551daf473f5dd38e472d210c1d5d367638",
+  "results/extension/ceb-absolute-seed1008.json": "a4c4a4a853b1e803a13c4446bb4663ed195d44c50bd4eddae86a9b6c638e7359",
+  "results/extension/ceb-absolute-seed1009.json": "5ee002ced1d39f1cd53c823ee5d50cfd59cf3e0fc48b6c99148bef0c72a10725",
+  "results/extension/ceb-absolute-seed1010.json": "7f6bf5b5cd197fc4b9108a52535ef180485cf09a59b6b66daaad3bd1a19dbb54",
+  "results/extension/ceb-absolute-seed1011.json": "62c3793989e4b8ba7017eaab2869d4dca895b1068f33f539c53357a71ae971f5",
+  "results/extension/ceb-absolute-seed1012.json": "c717fd9e6fa49cdc3bfa6962432b4fefadbb8f2ebe35780ffb07c266743b9edc",
+  "results/extension/ceb-absolute-seed1013.json": "90c27eb145671b46ed5f1b1199d657377d870a6f9b3b136d8209905365d6df50",
+  "results/extension/ceb-absolute-seed1014.json": "c184aaaee691fcb1e27d58b910790f3856b3a7919c0b9441fff46fafa8faa1c6",
+  "results/extension/ceb-absolute-seed1015.json": "bd6b05d6c03284454cf83b3519ebf7aa0c90d674e7e8b8b5d0dfbb2dbe1ed895",
+  "results/extension/ceb-absolute-seed1016.json": "63b81569e323a458305069bf5d7626d5d4388b3538b9f4714b84d2cf9ba26f98",
+  "results/extension/ceb-absolute-seed1017.json": "28ce56478a22ad12519149984fb513f28fcff74a3a030ab2de3b34362e271cff",
+  "results/extension/ceb-absolute-seed1018.json": "280f6ccaf4ed53a590ade8680b8cf43985ed7867b532eb16c7831e59a36b96c0",
+  "results/extension/ceb-absolute-seed1019.json": "02664566c3a1527633ca62c73ee416100e8a23463c15792ebd992697ff8ce5a2",
+  "results/extension/ceb-absolute-seed1020.json": "e4cfebd22c5fd6ee1c0b591ebebdbb3a15dcff5fdaa1855ef5193a9592906cc5",
+  "results/extension/ceb-absolute-seed1021.json": "778a76ab8bbd838467749c7f4cb8469d99f5dca71e69edba95255aaa32888e77",
+  "results/extension/ceb-absolute-seed1022.json": "225d4e2753a1095ee215afa759a31a5f6bba38dab1a991d8afa1256a0e4a9b5a",
+  "results/extension/ceb-absolute-seed1023.json": "9288310526bbf9bb863ca007b983425ad5b28421e321e1d0a8941d4d44508f8a",
+  "results/extension/ceb-absolute-seed1024.json": "e631054cc57d22bba6893e9b638083b76f3df82705451d7a8eae03c63e427675",
+  "results/extension/ceb-absolute-seed1025.json": "dac1bed3abc3abef9b60cc5fa14d9df21aa36cb9ae3a7e2bb9d0e7e7d0126e6d",
+  "results/extension/ceb-ratio-seed1000.json": "32761c3b85cea622d8c789bc91c41ba123afa1c36cf7dc6c5a25056f84d318db",
+  "results/extension/ceb-ratio-seed1001.json": "1063f497d8c892408cacdafe56003ff44bb1e474c678fe0b4856cdc938f421fa",
+  "results/extension/ceb-ratio-seed1002.json": "3b0ed123e6cc81981060837acc70f0dd0a01851b0827399ab7db80a76f1679c8",
+  "results/extension/ceb-ratio-seed1003.json": "1f1cf0038eb0ba25f209bf630e2980a110e22fb93d0ba438157b534ddfb7238d",
+  "results/extension/ceb-ratio-seed1004.json": "502d8d7a2ace6b442035c3b5f9026257d4746ba1bc0e8e1cc61834378fc951ae",
+  "results/extension/ceb-ratio-seed1005.json": "328759dcbb0d8785cb9ef7b63657a73b61864e80bacb2c10e1abb9de9b86182d",
+  "results/extension/ceb-ratio-seed1006.json": "efec9ea4a1e6fe402bfb981d14315b6eb9c0d1c6202138e5251426009db000db",
+  "results/extension/ceb-ratio-seed1007.json": "fe043bc252e73f56132e4bbe79aacab751f2501856e602fa3fcd7dcb78761657",
+  "results/extension/ceb-ratio-seed1008.json": "2b029682d7e41e7c83751fa4b134aa57de7dfd3a6d4e52c1606e5219523cd07b",
+  "results/extension/ceb-ratio-seed1009.json": "9dc81bbf15d1d2a5820e5ce4f1a28c6e1e00bef78bdde9d2f37ca1fac197a477",
+  "results/extension/ceb-ratio-seed1010.json": "e51280bf42d8aa94b96c469477c68c50c470012125be55a3d1c2cdca970bceb4",
+  "results/extension/ceb-ratio-seed1011.json": "71c8d3781f34725339ecf23db46f985189a0683802b7a3f658fb2a5f1729b1f1",
+  "results/extension/ceb-ratio-seed1012.json": "8471bd3a08e519a8434c9f52c1be4d4d329e2cb93469baa0d73e66d238837d1e",
+  "results/extension/ceb-ratio-seed1013.json": "39dfdf4f29ee842651b2778f514abb131650557f6f898c93b05a5c068e88a779",
+  "results/extension/ceb-ratio-seed1014.json": "b7400476b965327d3b01dbbfe43742a24c4acd953cdf89561eee4832da45c8fb",
+  "results/extension/ceb-ratio-seed1015.json": "257dc25388d3755352ada400b2b87f1837c8ffc001b135afb304b563573765f6",
+  "results/extension/ceb-ratio-seed1016.json": "9a23257a17ffb2f6f093a54979a41f3e4ee7ec90d21a422cd9cabac6b5c77415",
+  "results/extension/ceb-ratio-seed1017.json": "667f0f6482301e1819c1ae2628cd95dc4854964a91afba8b8d7296e8c4dd128b",
+  "results/extension/ceb-ratio-seed1018.json": "9b91870eae07a6530812cb38dcd013bc5bc8eeef05341c43f5dc1284ef415a77",
+  "results/extension/ceb-ratio-seed1019.json": "6d772ab81ad2394b25fec0db74d08f73479806c5f355db6f0625812806c6778a",
+  "results/extension/ceb-ratio-seed1020.json": "29687fcb96e9cb343552b1a3ab245841eaebdd0caa5f7acba8dda35d07322668",
+  "results/extension/ceb-ratio-seed1021.json": "cbb01e36a82b44ed83fcf73ea9f1d68c0c203d35e450fedb026787c74018d212",
+  "results/extension/ceb-ratio-seed1022.json": "1aa018a782232a37ae01ec0ffcc01650565283cdb3019ebf1de93cd333ca2a91",
+  "results/extension/ceb-ratio-seed1023.json": "86eac033bb65c9740cfd56b6c5578eecd34d046d1991e0c663be08c72faa25ff",
+  "results/extension/ceb-ratio-seed1024.json": "e5ef3f0ab00f2cd0d9a5a11abb6c367bfb61c347b826313915d7427e07d88ffc",
+  "results/extension/ceb-ratio-seed1025.json": "10c4181a694ffa0e34c8e0a5cf7532e7572cf65ba8931e0c23415e95f699c99b",
+  "results/extension/job-absolute-seed1000.json": "ab9e753513ee050ae570d2348f8fbd0ef282c6f3bb377f4fe03c93cc0ce81de2",
+  "results/extension/job-absolute-seed1001.json": "dfe21e271fb26560e6c4150c47cfff76910fd73f17dc62a7fc6464f70c42b809",
+  "results/extension/job-absolute-seed1002.json": "a9114355a838412b7373943d924db369a345b54ad0073d453e61a73978a8760c",
+  "results/extension/job-absolute-seed1003.json": "e773ca5c80c2895b19bdf4f5927407e3d6c7d1853f520109febab115fab845e0",
+  "results/extension/job-absolute-seed1004.json": "af88ad44e8a1026daf32fbe974c868e8ae07d2f79f98b25cde7da9e582c395d0",
+  "results/extension/job-absolute-seed1005.json": "c553a78c2f5c353985467e4bc6fa1572f9a3c4463af568f423f6f06a56fb38db",
+  "results/extension/job-absolute-seed1006.json": "cb267b1bdf5c42f748884ac155f5086a663ac40ece9a14c9753aa55d0f93c4d6",
+  "results/extension/job-absolute-seed1007.json": "441389a8653fd7007f78e741198b435fb8201ff8b3be589bc27582ccaa63b9f4",
+  "results/extension/job-absolute-seed1008.json": "4f690ff7c09ff828e69f078187f945cf35f3cda05adf880a50e5bd00e01b9b69",
+  "results/extension/job-absolute-seed1009.json": "af7f6907e5cff08f9cdc3bd93674bfe6062a49b565a0071459cd7d2c83e28c78",
+  "results/extension/job-absolute-seed1010.json": "afc696faae402745e318dcfcde8c8b7eef1c9a63cff21dcbf9a6193486abc072",
+  "results/extension/job-absolute-seed1011.json": "a296f8517f51bfecaac601377e6660a07c4e560731f696e5f5c4f01ed5f999df",
+  "results/extension/job-absolute-seed1012.json": "435e6f6cc06503fa0b9f23e398476a27c42fbeeac56a68e8dcd7335d326a6a81",
+  "results/extension/job-absolute-seed1013.json": "3d788e6c905ef83c9793613b0393dccb8079989774937059c9b6da7e7e6262cf",
+  "results/extension/job-absolute-seed1014.json": "fb856efe383b46aaace90f6869878fdf6f21809593d6fffce450fba19c76a21f",
+  "results/extension/job-absolute-seed1015.json": "d83b940c9817d89a7035416711d190a0c0711707dc09aeeaa5fddde55372a098",
+  "results/extension/job-absolute-seed1016.json": "671f7667ca00e23ad7f950be395d7d7947211db02159c9b2a57de44d2b64d8b0",
+  "results/extension/job-absolute-seed1017.json": "6f515133e8b3bb7963a3bc413f42e9de6cd83ddfd5ce75e7ad190c8635792e2f",
+  "results/extension/job-absolute-seed1018.json": "d47f2816c276c6f8dd0fed0c538ebfc9ac5853e0071b582a9e21d681e1793809",
+  "results/extension/job-absolute-seed1019.json": "940b680ae8cd2be83ba13b0bd38444c0d9016f08a6e372e7669413adcc8849ae",
+  "results/extension/job-absolute-seed1020.json": "6843ad0f554daeaedfcd2a3b0141d8694d8c54f3edb8f26e30edfd2999d0fc10",
+  "results/extension/job-absolute-seed1021.json": "e9a64c90b2f6c0e9cd3f058bf6a333e2e7ddab9eb11a17700275dd075d7c8cd2",
+  "results/extension/job-absolute-seed1022.json": "1ea27a19bcc88f2b9be3b4711cdc585b209389bfb3c599d0a473c86bbea62d9f",
+  "results/extension/job-absolute-seed1023.json": "f9ec9336c610db8fbda5289ce5381e37a225c1f9bbef8602c6687c50cd4345cd",
+  "results/extension/job-absolute-seed1024.json": "2796c57f78e1d282c6afd3a27695e2925e409847aad18b0497e8dce048912072",
+  "results/extension/job-absolute-seed1025.json": "146c9fe4a6db129e77690d7562883b7defb88ecaf6418a297fb2addc133c4e09",
+  "results/extension/job-ratio-seed1000.json": "80e9c8655a8adda57c31d05f9a4ee2fc282960f7de077c7f5842bdc961fd4057",
+  "results/extension/job-ratio-seed1001.json": "250e67545bd4d741f8f170a7b82228490427f584e875e49a3d7bc6ab92081ed8",
+  "results/extension/job-ratio-seed1002.json": "31e88d0291dd80e81e909c53807afb801d81e07ff88db95f2b484887869d521f",
+  "results/extension/job-ratio-seed1003.json": "537e5c291211760fe81cda809c6a6526ac0be6f52befd9b466924ea8b3e76a31",
+  "results/extension/job-ratio-seed1004.json": "4c4200009ba032d58bead0096566f3ed49c53caefd4f30e7fe157df66ecdd664",
+  "results/extension/job-ratio-seed1005.json": "fc1a861df38b87ec5dcca8ae1e828d83ebf9146380dd3ae3b9c8be2fc8c8e178",
+  "results/extension/job-ratio-seed1006.json": "57bbaab1cff03a15d2849e7834ffb47d14680600d8fb3a9535062f53dc408bda",
+  "results/extension/job-ratio-seed1007.json": "5136be8aae94119d2b8b0a49549654543cd8412fbf46abcceaf3709c6bb900b0",
+  "results/extension/job-ratio-seed1008.json": "f35476f1de56de39490af9b0aeaef242d5b9d1c3f4ba1531f84036a9ba93d14f",
+  "results/extension/job-ratio-seed1009.json": "a84c44f980c9041373e22317cb72d245dcd04ec65b3ba63e481b81e2481ee2f0",
+  "results/extension/job-ratio-seed1010.json": "c7790c46351a046f450294750e8c49cd6f4b61f5e4509b819adf95c5295f0a05",
+  "results/extension/job-ratio-seed1011.json": "054e21b1ff2bb90a56785bb92bbd8a9d5c50385b007401f03231e5abe32adeae",
+  "results/extension/job-ratio-seed1012.json": "9a2555208d47399c627c65e802e6b72c8f55182d050fc0971401a6d273893e60",
+  "results/extension/job-ratio-seed1013.json": "a3d541d8d0ae824bdf6dd69a0190f3f29df7ee9ed042525aa1758c9e9b2ab263",
+  "results/extension/job-ratio-seed1014.json": "96651df3eda7e324de5ad7632a842fa9a58477da6ccdda6c00cf071f72674686",
+  "results/extension/job-ratio-seed1015.json": "b63f7702df7824ae03ffdf53ea45fc18d29d8ab642311a94fe75da01a5f4abf5",
+  "results/extension/job-ratio-seed1016.json": "bab6e8ec5d4dae195cc64c37468d98e719ac6c16db23efec5b0dd839ca7b2970",
+  "results/extension/job-ratio-seed1017.json": "a6a2df8b75bba57c94add255eb7f897b9003c6f02b1bba53f1f70005ba908211",
+  "results/extension/job-ratio-seed1018.json": "f61899abd5a982d65bc61de16b45a38a10edb47da34d9370190b5b32c3bbb75e",
+  "results/extension/job-ratio-seed1019.json": "285baf7325e4d417728b72f020bde5ba18ff02e719d6ac3b68e593f72df664bf",
+  "results/extension/job-ratio-seed1020.json": "5192df83353d6634a1c8fdaab143c6060ecda2ab43335bfc98a7d5cf494ffdc7",
+  "results/extension/job-ratio-seed1021.json": "2bb849dd8da5df772f1d0fd86387e795fe9cf7026c973a65ad6ebcf81a6c650a",
+  "results/extension/job-ratio-seed1022.json": "ba3ea5ecb555864ae459a4190a13063c6fb878009971ee5e8f69c507e8b41bb9",
+  "results/extension/job-ratio-seed1023.json": "9e9c15731dc2daf3b192eed87a0b2d28357043ee9924a605e690e27d6e150b7a",
+  "results/extension/job-ratio-seed1024.json": "0eb41e8e731161787ad06f4076885ed3fec91275cc545a32b097c416adec210e",
+  "results/extension/job-ratio-seed1025.json": "7ad25e828ef33463a4e377ff024b42cbd3e5ced69f20066396fda13ec6a57707",
+  "results/extension-analysis.json": "67035dd644cefdb1a3d2c7da0c1e4309bf4b1055038541c88a73a4a31328fc05"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "data hash ceb-matrix.csv",
+   "ok": true,
+   "detail": "dc6cd87809277b43583ce62658c002c5c32f1ad4b07f6b261a17ebe129622920"
+  },
+  {
+   "name": "data hash init_ceb_mask.npy",
+   "ok": true,
+   "detail": "2648ba3863831e2fb7405b9b46440ea0bbf2ad29c187f74467584c94316011c0"
+  },
+  {
+   "name": "data hash job-matrix.csv",
+   "ok": true,
+   "detail": "d2ca376fc4692149630362e187c17e557ae6faa00ffef00b3341e4f006bda645"
+  },
+  {
+   "name": "data hash init_job_mask.npy",
+   "ok": true,
+   "detail": "982041e30fc7edfea3cff974d9c4482528dea8d32199ff4d3e90ba55a3aa98f0"
+  },
+  {
+   "name": "receipts: 104 exit 0, arguments match the run",
+   "ok": true,
+   "detail": "104 of 104 good; []"
+  },
+  {
+   "name": "progress.jsonl: every run ok",
+   "ok": true,
+   "detail": "104 of 104 ok"
+  },
+  {
+   "name": "matrix shapes CEB 3133 x 49, JOB 113 x 49",
+   "ok": true,
+   "detail": "{\"ceb\": {\"rows\": 3133, \"cols\": 49, \"default_s\": 10587.665450334549, \"optimal_s\": 3688.4883341789246}, \"job\": {\"rows\": 113, \"cols\": 49, \"default_s\": 181.0845799446106, \"optimal_s\": 68.0623927116394}}"
+  },
+  {
+   "name": "membership: 104 expected files, no extras",
+   "ok": true,
+   "detail": "104 of 104 present, 0 extra"
+  },
+  {
+   "name": "identity: file name matches workload, policy, seed fields",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "identities: counts, bounds, monotone explore time and total latency",
+   "ok": true,
+   "detail": "0 violations; first: []"
+  },
+  {
+   "name": "recomputed endpoints, intervals, verdicts, counts and mechanism match extension-analysis.json",
+   "ok": true,
+   "detail": "0 mismatches; first: []"
+  },
+  {
+   "name": "mechanism direction (absolute picks longer rows) holds under both averaging forms",
+   "ok": true,
+   "detail": "{\"ratio\": {\"mean_picked_row_latency_s\": 35.224, \"picks_weighted_picked_row_latency_s\": 26.541, \"model_timeout_rate\": 0.706, \"nonfinite_step_fraction\": 0.0, \"runs\": 26}, \"absolute\": {\"mean_picked_row_latency_s\": 49.826, \"picks_weighted_picked_row_latency_s\": 43.739, \"model_timeout_rate\": 0.61, \"nonfinite_step_fraction\": 0.0, \"runs\": 26}}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder steps of one CEB ratio run",
+   "rejected": true
+  },
+  {
+   "name": "change one primary-endpoint score (monotone-preserving)",
+   "rejected": true
+  },
+  {
+   "name": "drop one CEB ratio run",
+   "rejected": true
+  },
+  {
+   "name": "replace one run with a duplicate of another seed",
+   "rejected": true
+  },
+  {
+   "name": "flip policy label inside one run",
+   "rejected": true
+  },
+  {
+   "name": "swap arm membership of one seed with consistent labels",
+   "rejected": true
+  }
+ ],
+ "notes": [
+  "PROTOCOL.md does not say how mean picked-row latency is averaged. A first dry run with a picks-weighted mean disagreed with the analysis (CEB 26.5 s ratio, 43.7 s absolute); the reported values equal the mean of per-step means. Both forms are recorded; the direction is the same.",
+  "The last step of every run is a terminal record with only explore_s and total_latency_s."
+ ],
+ "recomputed": {
+  "primary_endpoint": 256.7577400390919,
+  "primary": {
+   "diff_s": 256.7577400390919,
+   "lo_s": 212.206836704185,
+   "hi_s": 301.30864337399885,
+   "n_a": 26,
+   "n_b": 26,
+   "verdict": "ratio better",
+   "mean_ratio_s": 5181.262749222608,
+   "mean_absolute_s": 5438.0204892617
+  },
+  "all": {
+   "ceb": {
+    "at_0.25": {
+     "diff_s": 134.25062177731434,
+     "lo_s": 46.34666490004501,
+     "hi_s": 222.15457865458364,
+     "n_a": 26,
+     "n_b": 26,
+     "verdict": "inconclusive",
+     "mean_ratio_s": 5809.966172493421,
+     "mean_absolute_s": 5944.216794270736
+    },
+    "at_0.5": {
+     "diff_s": 256.7577400390919,
+     "lo_s": 212.206836704185,
+     "hi_s": 301.30864337399885,
+     "n_a": 26,
+     "n_b": 26,
+     "verdict": "ratio better",
+     "mean_ratio_s": 5181.262749222608,
+     "mean_absolute_s": 5438.0204892617
+    },
+    "at_1.0": {
+     "diff_s": 181.10473786867533,
+     "lo_s": 147.97619403803165,
+     "hi_s": 214.233281699319,
+     "n_a": 26,
+     "n_b": 26,
+     "verdict": "ratio better",
+     "mean_ratio_s": 4672.4542998258885,
+     "mean_absolute_s": 4853.559037694564
+    },
+    "mechanism": {
+     "ratio": {
+      "mean_picked_row_latency_s": 35.22394425533217,
+      "picks_weighted_picked_row_latency_s": 26.541464910409175,
+      "model_timeout_rate": 0.7055456391949283,
+      "nonfinite_step_fraction": 0.0,
+      "runs": 26
+     },
+     "absolute": {
+      "mean_picked_row_latency_s": 49.826329823783325,
+      "picks_weighted_picked_row_latency_s": 43.7392395875661,
+      "model_timeout_rate": 0.6096687555953447,
+      "nonfinite_step_fraction": 0.0,
+      "runs": 26
+     }
+    }
+   },
+   "job": {
+    "at_0.25": {
+     "diff_s": 0.0,
+     "lo_s": 0.0,
+     "hi_s": 0.0,
+     "n_a": 26,
+     "n_b": 26,
+     "verdict": "tie",
+     "mean_ratio_s": 180.57228660583496,
+     "mean_absolute_s": 180.57228660583496
+    },
+    "at_0.5": {
+     "diff_s": 4.644022895739624,
+     "lo_s": -18.31272901706441,
+     "hi_s": 27.600774808543658,
+     "n_a": 26,
+     "n_b": 26,
+     "verdict": "tie",
+     "mean_ratio_s": 146.01893508434296,
+     "mean_absolute_s": 150.66295798008258
+    },
+    "at_1.0": {
+     "diff_s": 2.26203735975119,
+     "lo_s": -10.013368622401499,
+     "hi_s": 14.537443341903879,
+     "n_a": 26,
+     "n_b": 26,
+     "verdict": "tie",
+     "mean_ratio_s": 102.53072122427133,
+     "mean_absolute_s": 104.79275858402252
+    },
+    "mechanism": {
+     "ratio": {
+      "mean_picked_row_latency_s": 6.126792524366708,
+      "picks_weighted_picked_row_latency_s": 4.267743960748451,
+      "model_timeout_rate": 0.7443820224719101,
+      "nonfinite_step_fraction": 0.0,
+      "runs": 26
+     },
+     "absolute": {
+      "mean_picked_row_latency_s": 6.557115174956265,
+      "picks_weighted_picked_row_latency_s": 4.354673164853456,
+      "model_timeout_rate": 0.736426456071076,
+      "nonfinite_step_fraction": 0.0,
+      "runs": 26
+     }
+    }
+   }
+  },
+  "default_s": {
+   "ceb": 10587.665450334549,
+   "job": 181.0845799446106
+  },
+  "runs_read": 104
+ }
+}

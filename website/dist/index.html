@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Does LimeQO's ratio score matter? A replay study on CEB and JOB</title>
+  <meta name="description" content="An independent replay of LimeQO offline query optimization that tests ranking queries by absolute seconds saved instead of the paper's ratio score.">
+  <script type="module" crossorigin src="/offline-qo-ranking-score-replay/assets/main-BoETLVwt.js"></script>
+  <link rel="stylesheet" crossorigin href="/offline-qo-ranking-score-replay/assets/main-DixrGHCj.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="wordmark">LimeQO replay study</p>
+    <p class="masthead-meta">Offline query optimization, released latency matrices</p>
+  </header>
+  <main id="main">
+    <div id="app">
+      <section class="hero" aria-labelledby="question">
+        <div class="hero-text">
+          <h1 id="question">Does ranking queries by seconds saved beat LimeQO's ratio score?</h1>
+          <h2 class="setting">CEB at the 0.5× exploration budget, 26 seeds per score</h2>
+          <p class="finding">No. Mean total workload latency is 5181.3 s (1.439 h) with the paper's ratio score and 5438.0 s (1.511 h) when queries are ranked by predicted absolute saving. The absolute score is worse by 256.8 s, 95% interval [212.2, 301.3] s, entirely above the sealed 108 s margin.</p>
+          <p class="control">Control: our copy of the ratio score matches the paper. Over 3 baseline seeds it reached 1.411 h at the 0.5× budget, against 1.441 h for the authors' 20 released runs and 1.45 h in the paper.</p>
+          <p class="actions"><a class="button" href="#bench">Open the seed bench</a></p>
+        </div>
+        <aside class="reading" aria-labelledby="reading-title">
+          <h2 id="reading-title">One saved run: CEB, seed <span id="reading-seed">from the cohort</span>, 0.5× budget</h2>
+          <dl class="pair-list figures" id="reading-list">
+            <dt>Ratio score (paper)</dt><dd>loading</dd>
+            <dt>Absolute score (ours)</dt><dd>loading</dd>
+            <dt>Absolute minus ratio</dt><dd>loading</dd>
+          </dl>
+          <p class="note">One seed of the 26, read from the two per-run files that the validation script checked; the cohort mean is in the finding. Budget: half the default workload time.</p>
+        </aside>
+      </section>
+
+      <div class="halves">
+      <section aria-labelledby="paper-title" class="half">
+        <h2 id="paper-title">The paper: LimeQO on CEB</h2>
+        <p class="byline">Yi, Tian, Ives, Marcus. Low Rank Learning for Offline Query Optimization. SIGMOD 2025.</p>
+        <h3>What it set out to do</h3>
+        <p>A database that runs the same workload every day has idle hours. LimeQO spends them timing other plans for each query, using PostgreSQL hint sets, and keeps the fastest plan it finds. The goal is the lowest total workload latency for a given amount of offline exploration time, with no query ever made slower.</p>
+        <h3>The method in plain terms</h3>
+        <p>The workload becomes a matrix: one row per query, one column per hint set, a cell holds a measured latency. Most cells are unknown. A low-rank model fills in the unknown cells, treating timed-out runs as lower bounds. Each step, LimeQO explores the queries whose predicted best plan improves most on their current plan, measured as a ratio, then refits.</p>
+        <h3>Measurement setting: one machine, replayed</h3>
+        <p>Latencies were measured once by the authors on one machine (AMD Ryzen 5 3600, PostgreSQL 16.1, 49 hint sets); CEB has 3133 queries. We replay their released matrices; no query was run again.</p>
+        <h3>What we reproduced: CEB at the 0.5× budget</h3>
+        <p>Our ratio arm matches the paper: 3 baseline seeds gave 1.424 h, 1.418 h and 1.391 h at 0.5× (mean 1.411 h), against 1.441 h for the authors' 20 released runs and 1.45 h in the paper. At the same budget, released Greedy runs reach 1.642 h and released Random runs 2.238 h, so the ordering the paper reports holds.</p>
+      </section>
+
+      <section aria-labelledby="ours-title" class="half">
+        <h2 id="ours-title">Our extension: rank by absolute seconds saved</h2>
+        <p>The paper's objective is a sum of seconds, but its ranking score is a ratio, so a query going from a fraction of a second to less scores higher than a long query that saves far more time. We swapped only the score and kept everything else, then ran both scores on the same seeds. Protocol, runners, tests and lockfile were sealed before the extension ran; 8 of 8 sealed files were unchanged at run time.</p>
+        <h3>Result on CEB at the 0.5× budget, 26 seeds per score</h3>
+        <p>Over 26 seeds per arm, mean CEB total latency at the 0.5× budget is 5181.3 s (1.439 h) with the paper's ratio score and 5438.0 s (1.511 h) with the absolute score. The absolute score is worse by 256.8 s, 95% interval [212.2, 301.3] s, entirely above the sealed 108 s margin. The hypothesis failed and the paper's choice holds.</p>
+        <h3>Other budgets and the JOB workload, absolute minus ratio</h3>
+        <ul class="figures-list">
+          <li>CEB 0.25×: +134.3 s, 95% interval [46.3, 222.2] s, inconclusive</li>
+          <li>CEB 1.0×: +181.1 s, [148.0, 214.2] s, ratio better</li>
+          <li>JOB 1.0×: +2.3 s, [-10.0, 14.5] s, tie</li>
+        </ul>
+        <h3>Mechanism on CEB, steps up to the 0.5× budget</h3>
+        <p>The absolute score picked longer rows (mean picked-row latency 49.8 s vs 35.2 s) and its model timeout rate was lower (0.610 vs 0.706). Picking longer rows did not lower total latency. A picks-weighted mean gives 43.7 s vs 26.5 s, same direction; that averaging rule was fixed after a validation mismatch, so it is a disclosed definition. Non-finite prediction steps were 0.0 in both arms.</p>
+      </section>
+
+      </div>
+
+      <section id="bench" aria-labelledby="bench-title" class="bench" tabindex="-1">
+        <h2 id="bench-title">Seed bench: one extension run, both scores</h2>
+        <p class="lede">Pick a workload and a seed from the extension cohort, then a budget tick. The chart shows total workload latency as exploration time accumulates for that one seed. The evidence panel lists the step each score had reached at the budget and the files it came from.</p>
+        <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+        <div id="error" class="error" hidden>
+          <p>The saved results could not be loaded. The bench needs <code>data.json</code> next to this page; it may be missing, unreadable or still on its way. The text above does not depend on it.</p>
+          <button id="retry" type="button">Retry</button>
+        </div>
+        <div class="controls">
+          <label>Workload
+            <select id="workload">
+              <option value="ceb">CEB</option>
+              <option value="job">JOB</option>
+            </select>
+          </label>
+          <label>Seed
+            <select id="seed"></select>
+          </label>
+          <div class="ticks" role="group" aria-label="Exploration budget" id="ticks"></div>
+        </div>
+        <div class="bench-body">
+        <figure class="chart-figure">
+          <div class="scroll-region" role="region" aria-label="Chart: total latency against exploration time for the selected seed" tabindex="0">
+            <svg id="chart" viewBox="0 0 720 360" role="img" aria-labelledby="chart-caption"></svg>
+          </div>
+          <figcaption id="chart-caption">Total workload latency against offline exploration time, selected seed. Brass: ratio score. Graphite, dashed: absolute score. Ticks: budgets.</figcaption>
+          <div class="playback">
+            <button id="play" type="button">Replay the exploration</button>
+            <button id="pause" type="button">Pause</button>
+            <span id="playstate" class="muted" aria-live="polite">paused</span>
+          </div>
+        </figure>
+        <div class="evidence" aria-labelledby="evidence-title">
+          <h3 id="evidence-title">Evidence at the selected budget</h3>
+          <p id="compare" class="compare"></p>
+          <div class="stack-grid" id="arms"></div>
+          <p><button id="export" type="button" class="button">Export this case</button></p>
+          <p class="note">The export carries the package version, the data sha256, the claim ids and each run file's sha256. <code>website/tools/check_export.py</code> recomputes every value from the run files and rejects any mismatch.</p>
+        </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="more-title" class="disclosures">
+        <h2 id="more-title">Methods, evidence and limits</h2>
+        <details>
+          <summary>Checks on the extension runs</summary>
+          <ul>
+            <li>104 of 104 runs finished, with no crashes and no protocol amendment.</li>
+            <li>Separately implemented local validation: a standard-library script recomputed every endpoint from the per-run files and matched to 1e-6 (12 of 12 checks), and rejected 6 of 6 planted corruptions.</li>
+            <li>Clean rerun: 104 of 104 runs repeated with bytecode caches off; step lists were bit-identical.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <ul>
+            <li>Replay of latencies measured once by the authors on one machine. No new query was executed, so plan-time variance on another machine is not covered.</li>
+            <li>Two workloads only, CEB and JOB, and one alternative score. Stack and DSB workloads, LimeQO+, a second-machine rerun and other ranking scores are unrun.</li>
+            <li>The rerun used the same machine and the same numeric library build.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: arXiv 2504.06399, <a href="https://arxiv.org/abs/2504.06399">arxiv.org/abs/2504.06399</a>; published version <a href="https://doi.org/10.1145/3725412">doi.org/10.1145/3725412</a>.</li>
+            <li>Code and latency matrices: <a href="https://github.com/zixy17/LimeQO">github.com/zixy17/LimeQO</a>, MIT license. Our replay adapts the authors' notebook; the notice is in the package's third-party notices.</li>
+            <li>Design review used Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Low Rank Learning for Offline Query Optimization (LimeQO); not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/offline-qo-ranking-score-replay">Source and supplied research evidence</a></p></body>
+</html>

@@ -1,0 +1,6 @@
+# Structural numbers that are not measurements: citation identifiers, publication year, license version.
+2025
+2504.06399
+10.1145
+3725412
+4.0
