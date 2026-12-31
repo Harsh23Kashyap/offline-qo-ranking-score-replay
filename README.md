@@ -2,6 +2,9 @@
 
 This project reproduces one result from Low Rank Learning for Offline Query Optimization (LimeQO, SIGMOD 2025, arXiv 2504.06399v1) and tests one change to its method. All runs replay the latency matrices released with the paper's code (https://github.com/zixy17/LimeQO at commit d560b2fe, MIT). No database was run.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/offline-qo-ranking-score-replay/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/offline-qo-ranking-score-replay)
+
 ## Question
 
 LimeQO picks which query and hint pair to try next by a ratio score (Eq. 6). Does ranking by predicted absolute saving in seconds lower CEB total workload latency at the 0.5x exploration budget?
@@ -46,4 +49,4 @@ Requirements: uv, git, Python 3.11 to 3.14, Node with npm.
 
 Our code is MIT (`LICENSE`). `src/limeqo_replay.py` adapts MIT code from LimeQO; see `THIRD_PARTY_NOTICES.md` and `DATA_AND_LICENSES.md`.
 
-Written by Harsh Kashyap with AI assistance. This project is independent and is not affiliated with or endorsed by the paper's authors or their institutions.
+Harsh Kashyap conducted this independent study. It has no affiliation with or endorsement from the paper’s authors or their institutions.
