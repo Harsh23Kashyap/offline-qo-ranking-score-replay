@@ -15,7 +15,7 @@
     <p class="wordmark">LimeQO replay study</p>
     <p class="masthead-meta">Offline query optimization, released latency matrices</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <div id="app">
       <section class="hero" aria-labelledby="question">
         <div class="hero-text">
@@ -40,9 +40,9 @@
       <section aria-labelledby="paper-title" class="half">
         <h2 id="paper-title">The paper: LimeQO on CEB</h2>
         <p class="byline">Yi, Tian, Ives, Marcus. Low Rank Learning for Offline Query Optimization. SIGMOD 2025.</p>
-        <h3>What it set out to do</h3>
+        <h3>Why LimeQO tests query plans selectively</h3>
         <p>A database that runs the same workload every day has idle hours. LimeQO spends them timing other plans for each query, using PostgreSQL hint sets, and keeps the fastest plan it finds. The goal is the lowest total workload latency for a given amount of offline exploration time, with no query ever made slower.</p>
-        <h3>The method in plain terms</h3>
+        <h3>How the ratio score picks the next plan</h3>
         <p>The workload becomes a matrix: one row per query, one column per hint set, a cell holds a measured latency. Most cells are unknown. A low-rank model fills in the unknown cells, treating timed-out runs as lower bounds. Each step, LimeQO explores the queries whose predicted best plan improves most on their current plan, measured as a ratio, then refits.</p>
         <h3>Measurement setting: one machine, replayed</h3>
         <p>Latencies were measured once by the authors on one machine (AMD Ryzen 5 3600, PostgreSQL 16.1, 49 hint sets); CEB has 3133 queries. We replay their released matrices; no query was run again.</p>
