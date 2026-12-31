@@ -17,7 +17,7 @@
     <div id="app">
       <section class="hero" aria-labelledby="question">
         <div class="hero-text">
-          <h1 id="question">Which ranking score finds faster query plans within the same budget?</h1>
+          <h1 id="question">Does ranking by seconds saved find faster query plans?</h1>
           <h2 class="setting">CEB at the 0.5× exploration budget, 26 seeds per score</h2>
           <p class="finding">No. Mean total workload latency is 5181.3 s (1.439 h) with the paper's ratio score and 5438.0 s (1.511 h) when queries are ranked by predicted absolute saving. The absolute score is worse by 256.8 s, 95% interval [212.2, 301.3] s, entirely above the sealed 108 s margin.</p>
           <p class="control">Control: our copy of the ratio score matches the paper. Over 3 baseline seeds it reached 1.411 h at the 0.5× budget, against 1.441 h for the authors' 20 released runs and 1.45 h in the paper.</p>
