@@ -97,11 +97,17 @@ function renderSeeds(): void {
   sel.value = state.seed;
 }
 
+const compactChart = matchMedia("(max-width: 760px)");
+
 function renderChart(): void {
   const svg = document.querySelector<SVGSVGElement>("#chart")!;
   svg.replaceChildren();
   const { pair } = caseFor(state);
-  const W = 720, H = 360, L = 72, R = 24, T = 20, B = 64;
+  const compact = compactChart.matches;
+  const W = compact ? 270 : 720, H = compact ? 265 : 360;
+  const L = compact ? 53 : 72, R = compact ? 18 : 24;
+  const T = compact ? 36 : 20, B = compact ? 54 : 64;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   const all = [...pair.ratio.steps, ...pair.absolute.steps];
   const xMax = Math.max(...all.map((s) => s[0] as number), budgetLimit(state.workload, 1.0));
   const ys = all.map((s) => s[1] as number);
@@ -115,17 +121,19 @@ function renderChart(): void {
     t.textContent = `${Math.round(v)}`;
     svg.append(t);
   }
-  const yl = svgEl("text", { x: 16, y: T + (H - T - B) / 2, class: "axis", transform: `rotate(-90 16 ${T + (H - T - B) / 2})`, "text-anchor": "middle" });
+  const yl = svgEl("text", compact
+    ? { x: L, y: 20, class: "axis" }
+    : { x: 16, y: T + (H - T - B) / 2, class: "axis", transform: `rotate(-90 16 ${T + (H - T - B) / 2})`, "text-anchor": "middle" });
   yl.textContent = "total latency (s)";
   const xl = svgEl("text", { x: L + (W - L - R) / 2, y: H - 8, class: "axis", "text-anchor": "middle" });
-  xl.textContent = "offline exploration time (s)";
+  xl.textContent = compact ? "offline exploration budget" : "offline exploration time (s)";
   svg.append(yl, xl, svgEl("line", { x1: L, x2: W - R, y1: H - B, y2: H - B, class: "baseline" }));
   for (const b of data.budgets as number[]) {
     const bx = x(budgetLimit(state.workload, b));
     const on = b === state.budget;
     svg.append(svgEl("line", { x1: bx, x2: bx, y1: T, y2: H - B + 10, class: on ? "tick-line on" : "tick-line" }));
     const t = svgEl("text", { x: bx, y: H - B + 24, "text-anchor": "middle", class: on ? "axis tick-on" : "axis" });
-    t.textContent = `${budgetLabel(b)} ${Math.round(budgetLimit(state.workload, b))} s`;
+    t.textContent = compact ? budgetLabel(b) : `${budgetLabel(b)} ${Math.round(budgetLimit(state.workload, b))} s`;
     svg.append(t);
   }
   for (const p of POLICIES) {
@@ -215,6 +223,7 @@ function render(d: StudyData): void {
   renderTicks();
   update();
   document.querySelector("#export")!.addEventListener("click", exportCase);
+  compactChart.addEventListener("change", renderChart);
   setupPlayback();
 }
 

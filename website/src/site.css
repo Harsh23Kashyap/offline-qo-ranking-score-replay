@@ -77,10 +77,13 @@ select { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--control)
 
 .chart-figure { margin: 0; background: var(--surface); border: 1px solid var(--hair); border-radius: 16px; padding: 16px; }
 .chart-figure svg { display: block; width: 100%; min-width: 30rem; height: auto; }
+@media (max-width: 760px) {
+  .chart-figure svg { min-width: 0; max-width: 30rem; margin-inline: auto; }
+}
 .chart-figure figcaption { color: var(--muted); font-size: 0.875rem; margin-top: 8px; }
 #chart .grid { stroke: var(--hair); stroke-width: 1; }
 #chart .baseline { stroke: var(--control); stroke-width: 1; }
-#chart .axis { fill: var(--muted); font: 400 12px var(--mono); }
+#chart .axis { fill: var(--muted); font: 400 15px var(--mono); }
 #chart .tick-line { stroke: var(--control); stroke-width: 1; stroke-dasharray: 2 4; }
 #chart .tick-line.on { stroke: var(--accent); stroke-width: 2; stroke-dasharray: none; }
 #chart .tick-on { fill: var(--accent); font-weight: 500; }
